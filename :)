@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camp Life Dreams</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏕️ Camp Life Dreams</h1>
+    <div id="dayCounter">Giorno 1</div>
+    <div id="moneyCounter">💰 500</div>
+</header>
+
+<main>
+
+    <section class="panel">
+        <h2>Crea Personaggio</h2>
+
+        <input type="text" id="nameInput" placeholder="Nome">
+
+        <select id="personalityInput">
+            <option>Romantico</option>
+            <option>Sportivo</option>
+            <option>Timido</option>
+            <option>Creativo</option>
+            <option>Geloso</option>
+            <option>Socievole</option>
+        </select>
+
+        <button id="createBtn">
+            Aggiungi Personaggio
+        </button>
+    </section>
+
+    <section class="panel">
+        <h2>Personaggi</h2>
+        <div id="characters"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Negozio</h2>
+
+        <button onclick="buyFood()">
+            🍔 Compra Cibo (50)
+        </button>
+
+        <button onclick="buyGames()">
+            🎲 Compra Giochi (80)
+        </button>
+    </section>
+
+    <section class="panel">
+        <h2>Eventi</h2>
+        <div id="events"></div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
